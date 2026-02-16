@@ -1,4 +1,4 @@
-package com.sliit.productservice.entity;
+package com.sliit.product_service.entity;
 
 import jakarta.persistence.*;
 

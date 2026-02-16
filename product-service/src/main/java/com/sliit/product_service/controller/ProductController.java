@@ -1,11 +1,11 @@
-package com.sliit.productservice.controller;
+package com.sliit.product_service.controller;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 import java.util.*;
 
-import com.sliit.productservice.entity.Product;
-import com.sliit.productservice.repository.ProductRepository;
+import com.sliit.product_service.entity.Product;
+import com.sliit.product_service.repository.ProductRepository;
 
 @RestController
 @RequestMapping("/products")
